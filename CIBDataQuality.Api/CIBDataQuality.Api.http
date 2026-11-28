@@ -1,0 +1,6 @@
+@CIBDataQuality.Api_HostAddress = http://localhost:5298
+
+GET {{CIBDataQuality.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

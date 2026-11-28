@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CIBDataQuality.Api/CIBDataQuality.Api.csproj" />
+  <Project Path="CIBDataQuality.Application/CIBDataQuality.Application.csproj" />
+  <Project Path="CIBDataQuality.Domain/CIBDataQuality.Domain.csproj" />
+  <Project Path="CIBDataQuality.Infrastructure/CIBDataQuality.Infrastructure.csproj" />
+</Solution>
